@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Little Dinosaurs Adventure Coloring Book — 12 Bold &amp; Easy Printable Pages</title>
+  <style>
+    :root { --bg: #f4f9f1; --surface: #ffffff; --ink: #1e2d1f; --muted: #5a6e5c; --accent: #ec7d24; --accent-hover: #d36a15; --forest: #1f5436; --border: #dce8db; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+    .hero { background: linear-gradient(155deg, #1b4d31 0%, #2b6f47 55%, #377c4e 100%); color: #fafffa; padding: 64px 20px 56px; text-align: center; }
+    .badge { display: inline-block; background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28); padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; text-transform: uppercase; margin-bottom: 18px; }
+    .hero h1 { font-size: clamp(2rem, 4.5vw, 3.2rem); font-weight: 800; line-height: 1.15; max-width: 780px; margin: 0 auto 16px; }
+    .hero p { font-size: 1.1rem; color: #e2f5e7; max-width: 620px; margin: 0 auto 28px; }
+    .cta-btn { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; font-weight: 700; font-size: 1.05rem; padding: 15px 30px; border-radius: 12px; box-shadow: 0 10px 24px rgba(236,125,36,0.35); }
+    .cta-btn:hover { background: var(--accent-hover); }
+    .container { max-width: 1080px; margin: 0 auto; padding: 52px 20px; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; margin: 32px 0 52px; }
+    .sample-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 14px; cursor: zoom-in; }
+    .sample-card img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 10px; border: 1px solid #e3eee2; display: block; }
+    .sample-caption { margin-top: 12px; font-size: 0.94rem; font-weight: 600; text-align: center; }
+    .bottom-cta { background: var(--surface); border: 2px solid var(--forest); border-radius: 20px; padding: 40px 24px; text-align: center; }
+    footer { text-align: center; padding: 24px 20px 40px; color: var(--muted); font-size: 0.88rem; }
+    .lightbox { position: fixed; inset: 0; background: rgba(14,26,18,0.86); display: none; align-items: center; justify-content: center; padding: 24px; z-index: 999; }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 92vw; max-height: 90vh; border-radius: 10px; background: #fff; }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div class="badge">Bold &amp; Easy Kids Edition (Ages 3–8) · 12 Printable Pages</div>
+    <h1>Little Dinosaurs Adventure Coloring Book</h1>
+    <p>Friendly T-Rex bakers, scootering Triceratops, picnicking Stegosaurus, and cute dino friends in thick clean black lines made for crayons and markers.</p>
+    <a class="cta-btn" href="https://jjb816.gumroad.com/l/little-dinos-coloring" target="_blank" rel="noopener">Get All 12 Printable Pages — $3</a>
+  </section>
+  <main class="container">
+    <h2 style="text-align:center;">Sample Preview Gallery (4 of 12 Pages)</h2>
+    <div class="gallery">
+      <div class="sample-card" onclick="openLightbox('samples/page-01.png', 'T-Rex Baking Cupcakes')"><img src="samples/page-01.png" alt="Page 1" /><div class="sample-caption">Page 01 · T-Rex Baking</div></div>
+      <div class="sample-card" onclick="openLightbox('samples/page-02.png', 'Triceratops on Scooter')"><img src="samples/page-02.png" alt="Page 2" /><div class="sample-caption">Page 02 · Scooter Triceratops</div></div>
+      <div class="sample-card" onclick="openLightbox('samples/page-03.png', 'Stegosaurus Picnic')"><img src="samples/page-03.png" alt="Page 3" /><div class="sample-caption">Page 03 · Stegosaurus Picnic</div></div>
+      <div class="sample-card" onclick="openLightbox('samples/page-04.png', 'Brontosaurus Garden')"><img src="samples/page-04.png" alt="Page 4" /><div class="sample-caption">Page 04 · Garden Brontosaurus</div></div>
+    </div>
+    <section class="bottom-cta">
+      <h2 style="margin-bottom:10px;">Ready to Color All 12 Dino Adventure Pages?</h2>
+      <p style="color:var(--muted);margin-bottom:24px;">Download the complete 12-page printable pack + offline Save-as-PDF sheet right now for $3.</p>
+      <a class="cta-btn" href="https://jjb816.gumroad.com/l/little-dinos-coloring" target="_blank" rel="noopener">Download Full Pack on Gumroad ($3)</a>
+    </section>
+  </main>
+  <footer>Little Dinosaurs Adventure Coloring Book · Bold &amp; Easy Printable Series</footer>
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()"><img id="lightbox-img" src="" alt="" /></div>
+  <script>
+    function openLightbox(src, alt) { document.getElementById('lightbox-img').src = src; document.getElementById('lightbox-img').alt = alt; document.getElementById('lightbox').classList.add('open'); }
+    function closeLightbox() { document.getElementById('lightbox').classList.remove('open'); }
+  </script>
+</body>
+</html>
